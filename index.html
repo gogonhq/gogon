@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://gogon.io/">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="theme-color" content="#12161c">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
@@ -26,6 +27,7 @@
     "url": "https://gogon.io/",
     "logo": "https://gogon.io/assets/gogon-400.png",
     "email": "contact@gogon.io",
+    "foundingDate": "2026",
     "address": { "@type": "PostalAddress", "addressCountry": "AL" },
     "brand": [
       { "@type": "Brand", "name": "Streamfiesta", "url": "https://gogon.io/products/streamfiesta/" }
@@ -48,19 +50,29 @@
             <li><a href="#products">Products</a></li>
             <li><a href="#approach">Approach</a></li>
             <li><a href="#company">Company</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a class="nav-cta" href="#contact">Contact</a></li>
           </ul>
         </nav>
       </div>
     </header>
 
     <div class="hero">
-      <div class="wrap">
-        <h1>We build our own <span class="accent">software products.</span></h1>
-        <p>Gogon is an independent, self-funded software company. We find problems people struggle with, then design, build and own the products that solve them.</p>
-        <div class="actions">
-          <a class="button" href="#products">See our products</a>
-          <a class="button ghost" href="#contact">Contact us</a>
+      <div class="wrap hero-grid">
+        <div>
+          <span class="pill">Independent software company</span>
+          <h1>We build our own <span class="accent">software products.</span></h1>
+          <p>Gogon is an independent, self-funded software company. We find problems people struggle with, then design, build and own the products that solve them.</p>
+          <div class="actions">
+            <a class="button" href="#products">See our products</a>
+            <a class="button ghost" href="#contact">Contact us</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="ring"></span>
+          <span class="ring inner"></span>
+          <span class="dot one"></span>
+          <span class="dot two"></span>
+          <img src="/assets/gogon-400.png" alt="" width="400" height="400">
         </div>
       </div>
     </div>
@@ -69,26 +81,38 @@
   <main id="main">
     <section id="products" aria-labelledby="products-title">
       <div class="wrap">
-        <span class="eyebrow">Products</span>
-        <h2 id="products-title">What we make</h2>
-        <p class="section-lede">Each Gogon product has its own name and its own users. Gogon is the company behind them.</p>
+        <div class="section-head">
+          <span class="eyebrow">Products</span>
+          <h2 id="products-title">What we make</h2>
+          <p class="section-lede">Each Gogon product has its own name and its own users. Gogon is the company behind them.</p>
+        </div>
 
         <ul class="products">
-          <li class="product-card">
-            <header>
-              <img src="/assets/streamfiesta.svg" alt="" width="48" height="48">
-              <div>
-                <h3>Streamfiesta</h3>
-                <span class="category">Learning</span>
+          <li class="feature">
+            <div class="feature-body">
+              <div class="feature-title">
+                <img src="/assets/streamfiesta.svg" alt="" width="52" height="52">
+                <div>
+                  <h3>Streamfiesta</h3>
+                  <span class="category">Learning</span>
+                </div>
               </div>
-            </header>
-            <p>Cohort-based learning with social accountability. Instructors run cohorts with scheduled sessions, reviewed work and visible progress, and learners get concrete help catching up when they fall behind.</p>
-            <div class="card-foot">
-              <span class="status">Not launched yet</span>
-              <a href="/products/streamfiesta/">About Streamfiesta <span aria-hidden="true">→</span></a>
+              <p>Cohort-based learning with social accountability. Instructors run cohorts with a start and an end date, and learners take part together instead of alone.</p>
+              <ul class="checks">
+                <li>Scheduled lessons and live sessions</li>
+                <li>Work reviewed by instructors, with feedback</li>
+                <li>Visible progress and concrete help catching up</li>
+              </ul>
+              <div class="card-foot">
+                <span class="status">Not launched yet</span>
+                <a href="/products/streamfiesta/">About Streamfiesta <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+            <div class="feature-art" aria-hidden="true">
+              <img src="/assets/streamfiesta.svg" alt="" width="128" height="128">
             </div>
           </li>
-          <li class="product-card upcoming">
+          <li class="upcoming">
             <h3>More to come</h3>
             <p>Streamfiesta is our first product. New Gogon products will be listed here as they are released.</p>
           </li>
@@ -96,10 +120,12 @@
       </div>
     </section>
 
-    <section id="approach" aria-labelledby="approach-title">
+    <section id="approach" class="alt" aria-labelledby="approach-title">
       <div class="wrap">
-        <span class="eyebrow">Approach</span>
-        <h2 id="approach-title">How we build</h2>
+        <div class="section-head">
+          <span class="eyebrow">Approach</span>
+          <h2 id="approach-title">How we build</h2>
+        </div>
         <ul class="points">
           <li>
             <h3>Start from a real problem</h3>
@@ -122,15 +148,19 @@
     </section>
 
     <section id="company" aria-labelledby="company-title">
-      <div class="wrap">
-        <span class="eyebrow">Company</span>
-        <h2 id="company-title">About Gogon</h2>
-        <p>Gogon is an independent software company that designs, builds and owns its products. Streamfiesta is the first, and more will follow.</p>
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow">Company</span>
+          <h2 id="company-title">About Gogon</h2>
+          <p>Gogon is an independent software company that designs, builds and owns its products. Streamfiesta is the first, and more will follow.</p>
+        </div>
         <dl class="facts">
           <dt>Company</dt>
           <dd>Gogon SHPK</dd>
           <dt>Registered in</dt>
           <dd>Albania</dd>
+          <dt>Founded</dt>
+          <dd>2026</dd>
           <dt>Products</dt>
           <dd><a href="/products/streamfiesta/">Streamfiesta</a></dd>
           <dt>Email</dt>
@@ -145,20 +175,51 @@
           <span class="eyebrow">Contact</span>
           <h2 id="contact-title">Get in touch</h2>
           <p>For questions about Gogon or any of our products, partnerships or press, email us.</p>
-          <a class="button" href="mailto:contact@gogon.io">contact@gogon.io</a>
+          <div class="actions">
+            <a class="button" href="mailto:contact@gogon.io">contact@gogon.io</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site">
-    <div class="wrap">
-      <span>© 2026 Gogon SHPK</span>
-      <ul>
-        <li><a href="/products/streamfiesta/">Streamfiesta</a></li>
-        <li><a href="/privacy.html">Privacy</a></li>
-        <li><a href="mailto:contact@gogon.io">contact@gogon.io</a></li>
-      </ul>
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="/" aria-label="Gogon home">
+          <img src="/assets/gogon-96.png" alt="" width="36" height="36">
+          Gogon
+        </a>
+        <p>An independent software company that designs, builds and owns its products.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <p class="f-head">Products</p>
+          <ul>
+            <li><a href="/products/streamfiesta/">Streamfiesta</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="f-head">Company</p>
+          <ul>
+            <li><a href="/#approach">Approach</a></li>
+            <li><a href="/#company">About Gogon</a></li>
+            <li><a href="/privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="f-head">Contact</p>
+          <ul>
+            <li><a href="mailto:contact@gogon.io">contact@gogon.io</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="wrap">
+        <span>© 2026 Gogon SHPK</span>
+        <span>Registered in Albania</span>
+      </div>
     </div>
   </footer>
 </body>

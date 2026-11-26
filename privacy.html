@@ -10,6 +10,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="theme-color" content="#12161c">
   <meta name="color-scheme" content="light dark">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -27,7 +28,7 @@
             <li><a href="/#products">Products</a></li>
             <li><a href="/#approach">Approach</a></li>
             <li><a href="/#company">Company</a></li>
-            <li><a href="/#contact">Contact</a></li>
+            <li><a class="nav-cta" href="/#contact">Contact</a></li>
           </ul>
         </nav>
       </div>
@@ -55,13 +56,42 @@
   </main>
 
   <footer class="site">
-    <div class="wrap">
-      <span>© 2026 Gogon SHPK</span>
-      <ul>
-        <li><a href="/">Gogon</a></li>
-        <li><a href="/products/streamfiesta/">Streamfiesta</a></li>
-        <li><a href="mailto:contact@gogon.io">contact@gogon.io</a></li>
-      </ul>
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="/" aria-label="Gogon home">
+          <img src="/assets/gogon-96.png" alt="" width="36" height="36">
+          Gogon
+        </a>
+        <p>An independent software company that designs, builds and owns its products.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <p class="f-head">Products</p>
+          <ul>
+            <li><a href="/products/streamfiesta/">Streamfiesta</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="f-head">Company</p>
+          <ul>
+            <li><a href="/#approach">Approach</a></li>
+            <li><a href="/#company">About Gogon</a></li>
+            <li><a href="/privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="f-head">Contact</p>
+          <ul>
+            <li><a href="mailto:contact@gogon.io">contact@gogon.io</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="wrap">
+        <span>© 2026 Gogon SHPK</span>
+        <span>Registered in Albania</span>
+      </div>
     </div>
   </footer>
 </body>
