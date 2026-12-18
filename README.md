@@ -32,6 +32,7 @@ Check them before going live:
 
 - Legal name: Gogon SHPK
 - Registered in: Albania (no city or street address is shown)
+- NIPT (Albanian tax number): M63617202R, in the company facts, the footer, the privacy page and the JSON-LD `taxID`
 - Founded: 2026
 - Contact: contact@gogon.io
 - "Independent, self-funded" (the About section)
